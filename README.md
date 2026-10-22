@@ -1,32 +1,36 @@
-# React + TypeScript + Vite
+# Mon Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Projet de portfolio moderne développé avec **React 19 (version stable)**, **TypeScript**, **Tailwind CSS v4** et **Vite**.
 
-Currently, two official plugins are available:
+## 🚀 Fonctionnalités & Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- ⚛️ **React 19.3+** : Version stable avec les dernières optimisations du moteur React.
+- ⚡ **Vite 8** : Environnement de développement ultra-rapide avec HMR (Hot Module Replacement).
+- 🔷 **TypeScript** : Typage statique complet pour un code propre et maintenable.
+- 🎨 **Tailwind CSS v4** : Styles utilitaires modernes et performants.
+- 🧩 **Lucide Icons** : Pack d'icônes vectorielles légères et modernes.
 
-## React Compiler
+## 🛠️ Commandes utiles
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Dans le terminal, à la racine du dossier `Portfolio` :
 
-## Expanding the Oxlint configuration
+```bash
+# Lancer le serveur de développement local
+npm run dev
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+# Compiler le projet pour la production (TypeScript + Vite build)
+npm run build
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+# Prévisualiser la version de production locale
+npm run preview
+
+# Lancer le linter
+npm run lint
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 📁 Structure du projet
+
+- `src/App.tsx` : Composant principal du portfolio (Navigation, Hero, À propos, Compétences, Projets, Contact).
+- `src/index.css` : Import de Tailwind CSS et styles globaux.
+- `src/main.tsx` : Point d'entrée de l'application React.
+- `index.html` : Fichier HTML d'accueil configuré en français avec méta-tags de base.
